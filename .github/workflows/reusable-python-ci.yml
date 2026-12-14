@@ -1,0 +1,35 @@
+name: Reusable Python/uv CI
+
+on:
+  workflow_call:
+    inputs:
+      python-version:
+        type: string
+        default: "3.12"
+      working-directory:
+        type: string
+        default: "."
+      sync-args:
+        type: string
+        default: "--frozen"
+      lint-cmd:
+        type: string
+        default: "uv run ruff check src tests"
+      test-cmd:
+        type: string
+        default: "uv run pytest tests -q"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: ${{ inputs.python-version }}
+      - run: uv sync ${{ inputs.sync-args }}
+      - run: ${{ inputs.lint-cmd }}
+      - run: ${{ inputs.test-cmd }}

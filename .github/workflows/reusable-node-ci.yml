@@ -1,0 +1,26 @@
+name: Reusable Node/pnpm CI
+
+on:
+  workflow_call:
+    inputs:
+      node-version:
+        type: string
+        default: "22"
+      install-cmd:
+        type: string
+        default: "pnpm install --frozen-lockfile"
+      check-cmd:
+        type: string
+        required: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ inputs.node-version }}
+      - run: ${{ inputs.install-cmd }}
+      - run: ${{ inputs.check-cmd }}

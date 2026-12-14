@@ -39,7 +39,8 @@ One backend engine (`Nothing-up/engine`) exposes a single `/api/factory/*` HTTP/
 | [**Nothing-up/site**](https://github.com/Nothing-up/site) | Astro · React | The [nothingup.org](https://nothingup.org) website, consuming `@nothingup/factory-ui`, `@nothingup/book`, and `@nothingup/games` directly as packages. | Apache-2.0 (code) · CC BY-NC 4.0 (content) |
 | [**Nothing-up/book**](https://github.com/Nothing-up/book) | Markdown · Python (`@nothingup/book`) | The manuscript, footnote sidecars, EPUB builder, cover art, diagrams, and published artifacts for *Nothing Up*. | Apache-2.0 (code) · CC BY-NC 4.0 (text & art) |
 | [**Nothing-up/games**](https://github.com/Nothing-up/games) | TypeScript (`@nothingup/games`) | Browser game engine, simulation harness, and cartridges (*Drake's World*, *Sovereign Australia*, *Rock Giant*, *Kraken*, *Harbour*). | Apache-2.0 (code) · CC BY-NC 4.0 (content) |
-| [**Nothing-up/reach-data**](https://github.com/Nothing-up/reach-data) | JSON · JSON Schema | Open, citation-enforced global AI datasets — countries, Australian data centres (PUE & TFLOP/s per W), subsea cables, universities, trade agreements, clean energy pipeline, NRF co-investors, and Treasury grounding. | CC BY 4.0 |
+| [**Nothing-up/liberty-machine**](https://github.com/Nothing-up/liberty-machine) | Astro · React | Internal governance, drones, checkpoints, and VSM console (private). | Private |
+| **`site/data/world/`** (inside [`Nothing-up/site`](https://github.com/Nothing-up/site)) | JSON · JSON Schema | Open, citation-enforced global AI datasets — countries, Australian data centres (PUE & TFLOP/s per W), subsea cables, universities, trade agreements, clean energy pipeline, NRF co-investors, and Treasury grounding. | CC BY 4.0 |
 
 > [`Nothing-up/nothing-up-my-sleeve`](https://github.com/Nothing-up/nothing-up-my-sleeve) is archived — its code and history have been split into `engine`, `factory`, `site`, `book`, and `games`.
 
