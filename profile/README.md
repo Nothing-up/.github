@@ -36,10 +36,12 @@ One backend engine (`Nothing-up/engine`) exposes a single `/api/factory/*` HTTP/
 | --- | --- | --- | --- |
 | [**Nothing-up/engine**](https://github.com/Nothing-up/engine) | Python (`nothingup` / `nup`) | MLX & PyTorch pretraining, LoRA/SFT fine-tuning, evaluation, corpus/tokeniser tooling, and the unified `/api/factory/*` FastAPI engine. | Apache-2.0 |
 | [**Nothing-up/factory**](https://github.com/Nothing-up/factory) | TypeScript · Rust · Python | Unified client suite: shared React UI (`@nothingup/factory-ui`), macOS/Windows/Linux Tauri v2 desktop app (`@nothingup/factory-desktop`), and Textual/Rich terminal UI (`nothingup-tui`). | Apache-2.0 |
-| [**Nothing-up/site**](https://github.com/Nothing-up/site) | Astro · React | The [nothingup.org](https://nothingup.org) website, consuming `@nothingup/factory-ui` directly as a package. | Apache-2.0 (code) · CC BY-NC 4.0 (content) |
-| [**Nothing-up/reach-data**](https://github.com/Nothing-up/reach-data) | JSON · JSON Schema | Open, citation-enforced datasets powering **Masaq's Reach** — countries, Australian data centres (PUE & TFLOP/s per W), subsea cables, universities, trade agreements, clean energy pipeline, NRF co-investors, and Treasury grounding. | CC BY 4.0 |
+| [**Nothing-up/site**](https://github.com/Nothing-up/site) | Astro · React | The [nothingup.org](https://nothingup.org) website, consuming `@nothingup/factory-ui`, `@nothingup/book`, and `@nothingup/games` directly as packages. | Apache-2.0 (code) · CC BY-NC 4.0 (content) |
+| [**Nothing-up/book**](https://github.com/Nothing-up/book) | Markdown · Python (`@nothingup/book`) | The manuscript, footnote sidecars, EPUB builder, cover art, diagrams, and published artifacts for *Nothing Up*. | Apache-2.0 (code) · CC BY-NC 4.0 (text & art) |
+| [**Nothing-up/games**](https://github.com/Nothing-up/games) | TypeScript (`@nothingup/games`) | Browser game engine, simulation harness, and cartridges (*Drake's World*, *Sovereign Australia*, *Rock Giant*, *Kraken*, *Harbour*). | Apache-2.0 (code) · CC BY-NC 4.0 (content) |
+| [**Nothing-up/reach-data**](https://github.com/Nothing-up/reach-data) | JSON · JSON Schema | Open, citation-enforced global AI datasets — countries, Australian data centres (PUE & TFLOP/s per W), subsea cables, universities, trade agreements, clean energy pipeline, NRF co-investors, and Treasury grounding. | CC BY 4.0 |
 
-> [`Nothing-up/nothing-up-my-sleeve`](https://github.com/Nothing-up/nothing-up-my-sleeve) is archived — its code and history have been split into `engine`, `factory`, and `site`.
+> [`Nothing-up/nothing-up-my-sleeve`](https://github.com/Nothing-up/nothing-up-my-sleeve) is archived — its code and history have been split into `engine`, `factory`, `site`, `book`, and `games`.
 
 ---
 
@@ -104,8 +106,8 @@ cd site && pnpm install && pnpm dev          # http://localhost:4321 (/api -> :8
 
 ## Licences & Contact
 
-- **Code** (`engine`, `factory`, and `site` source code): **Apache-2.0** — build anything with it, for any purpose.
-- **Masaq's Reach datasets** (`reach-data`): **CC BY 4.0** — share and adapt with attribution to Nothing Up and the cited primary sources.
-- **Corpus manifests, synthetic lessons, browser weights, book, and site content**: **CC BY-NC 4.0** — free for non-commercial training and research with attribution; commercial release of models trained on the NC corpus requires prior written approval. See [`Nothing-up/site/NOTICE.md`](https://github.com/Nothing-up/site/blob/main/NOTICE.md) and [nothingup.org/licensing](https://nothingup.org/licensing).
+- **Code** (`engine`, `factory`, `site`, `book` build scripts, and `games` engine): **Apache-2.0** — build anything with it, for any purpose.
+- **Global AI & Australia datasets** (`reach-data`): **CC BY 4.0** — share and adapt with attribution to Nothing Up and the cited primary sources.
+- **Corpus manifests, synthetic lessons, browser weights, book, game content, and site content**: **CC BY-NC 4.0** — free for non-commercial training and research with attribution; commercial release of models trained on the NC corpus requires prior written approval. See [`Nothing-up/site/NOTICE.md`](https://github.com/Nothing-up/site/blob/main/NOTICE.md) and [nothingup.org/licensing](https://nothingup.org/licensing).
 
 Questions, data corrections, or commercial licence requests: open an issue in the relevant repository or write to [hello@nothingup.org](mailto:hello@nothingup.org).
